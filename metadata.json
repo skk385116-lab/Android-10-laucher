@@ -1,0 +1,6 @@
+{
+  "name": "Android 10",
+  "description": "An interactive Android 10 (API 29) virtual device experience featuring lock screen, gesture navigation, quick settings shade, built-in system apps, and the Android 10 Easter Egg.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Android 10</string>
+    <string name="cd_unlock_device">Unlock Android 10 device</string>
+    <string name="cd_back_button">Navigate back</string>
+    <string name="cd_home_button">Go to home screen</string>
+    <string name="cd_recents_button">Open recent apps</string>
+    <string name="cd_app_drawer">Open app drawer</string>
+    <string name="cd_quick_settings">Expand quick settings</string>
+    <string name="cd_power_menu">Open power menu</string>
+</resources>
